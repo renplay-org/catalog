@@ -84,6 +84,22 @@ match:
 engine: renpy
 runtime: 8.5.3
 releases:
+  - version: "Alpha-v28.2"
+    date: "2026-12-06"
+    madeWith: 8.5.3
+    status: broken
+    archives:
+      - name: MonGirlDreams-Alpha-v28.2-pc.zip
+        size: 891722556
+        sha256: "0940dced651547baae326dc33e9edadf77bd71eea79e986e1165d22c42ec59e8"
+        platform: pc
+    verified:
+      date: "2026-12-06"
+      renplay: 4.14.0
+      browsers:
+        - chromium
+      notes: "Broken. The automated test on the lab's own Renplay found it failing, with Ren'Py's own
+        error: FileNotFoundError: [Errno 44] No such file or directory: '//game/../Mods/'"
   - version: "Alpha-v28.1a"
     date: "2026-09-02"
     madeWith: 8.5.2
